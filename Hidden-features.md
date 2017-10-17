@@ -5,6 +5,8 @@ There will be **no further support** for those algorithms other than implementin
 In most cases the user will have to figure out how to get their **shared secret** for the account they want to add by themselves. Remember: **Google is your friend**! Any questions on how to get the secret will be ignored (like I said, no further support).
 
 # How to enable the hidden features
+
+0. This only works with andOTP versions **newer than v0.2.8**
 1. Go to the "About" page in andOTP
 2. Find the tile that says "Version"
 3. Tap it seven times (will start to count after 3 taps)
