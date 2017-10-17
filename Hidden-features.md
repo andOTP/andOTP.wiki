@@ -1,5 +1,5 @@
 This page describes the hidden (experimental) features implemented in andOTP.
-Most of these features will be non-standard OTP algorithms that were implemented on special request.
+Most of these features will be **non-standard OTP algorithms** that were implemented on special request.
 Since I don't have time to fully support every algorithm out there those are hidden and **only for users that know what they are doing**.
 There will be **no further support** for those algorithms other than implementing them.
 In most cases the user will have to figure out how to get their **shared secret** for the account they want to add by themselves. Remember: **Google is your friend**! Any questions on how to get the secret will be ignored (like I said, no further support).
@@ -10,6 +10,9 @@ In most cases the user will have to figure out how to get their **shared secret*
 3. Tap it seven times (will start to count after 3 taps)
 4. Read **and understand** the dialog that pops up
 5. Click on "OK"
+
+After the features are enabled they will persist until you clear the apps data.
+Even then already added accounts with non-standard algorithms will still work, you just won't be able to add new ones.
 
 # Hidden features
 
