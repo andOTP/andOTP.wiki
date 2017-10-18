@@ -14,7 +14,7 @@ In most cases the user will have to figure out how to get their **shared secret*
 5. Click on "OK"
 
 After the features are enabled they will persist until you clear the apps data.
-Even then already added accounts with non-standard algorithms will still work, you just won't be able to add new ones.
+Even then already added accounts with non-standard algorithms (from a restored backup for example) will still work, you just won't be able to add new ones.
 
 # Hidden features
 
