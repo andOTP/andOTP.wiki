@@ -4,6 +4,7 @@ To migrate your accounts from other 2FA apps you have different options, here I 
 
 ## [android-otp-extractor](https://github.com/puddly/android-otp-extractor)
 * **Language**: Python
+* **Created by**: [puddly](https://github.com/puddly)
 * **Requires**: a rooted phone and access to a PC with ADB and Python 3.6+
 * **Generates**:
   - QR codes to be scanned by andOTP
@@ -19,5 +20,6 @@ To migrate your accounts from other 2FA apps you have different options, here I 
 
 ## [freeotp-export](https://github.com/viljoviitanen/freeotp-export)
 * **Language**: JavaScript
+* **Created by**: [viljoviitanen](https://github.com/viljoviitanen)
 * **Requires**: a rooted phone or access to a PC with ADB
 * **Generates**: QR codes to be scanned by andOTP
