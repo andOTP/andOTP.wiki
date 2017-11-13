@@ -16,7 +16,7 @@
 ## Validation of the password
 
 1. Use [PBKDF2](http://en.wikipedia.org/wiki/PBKDF2) to generate a temporary key `Ktmp` from the entered password and the stored salt `S`
-2. Split `KT` into two single keys `K2` and `K3`
+2. Split `Ktmp` into two single keys `K2` and `K3`
 3. Compare `K3` to the stored value
 4. Use the generated `K2` to decrypt `K1`
 
