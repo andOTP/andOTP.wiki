@@ -25,6 +25,6 @@
 # TODO
 
 - [ ] Implement function to generate `K2` and `K3` from a password
-- [ ] Implement function to verify a entered password against `K3` and decrypt `K1`
+- [ ] Implement function to verify an entered password against `K3` and decrypt `K1`
 - [ ] Add functions to automatically migrate from the old SHA256-based password store to the new [PBKDF2](http://en.wikipedia.org/wiki/PBKDF2)-based one
 - [ ] Add an option for the user to switch from the default KeyStore-based storage to the password based one
