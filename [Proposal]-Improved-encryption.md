@@ -3,8 +3,8 @@
 
 1. Randomly generated key `K1` and `IV` used to encrypt data files
 2. Store `K1` encrypted using a second key `K2` with the following two options:
-   1. Randomly generated `K2` stored in the Android KeyStore (**fully implemented**)
-   2. Key `K2` generated from a user-defined password `PW` and a randomly generated salt `S` (**see todo below**)
+   1. Randomly generated `K2` stored in the Android KeyStore (*fully implemented*)
+   2. Key `K2` generated from a user-defined password `PW` and a randomly generated salt `S` (*see TODO below*)
 3. `IV` is stored with the encrypted data files (prepended)
 
 ## Generation of `K2` from a password
