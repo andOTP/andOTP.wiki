@@ -10,7 +10,7 @@
 
 1. Use `PBKDF2` to generate a temporary key (`KT`) from `PW` and `S`
 2. Split `KT` into two single keys `K2` and `K3`
-3. Store `K3` and `S`
+3. Store `K3` and `S` in the preferences
 
 # Validation of the password
 
