@@ -18,8 +18,14 @@ To migrate your accounts from other 2FA apps you have different options, here I 
 
 # FreeOTP
 
+## [freeotp_migrate.py](https://www.stavros.io/tips/migrate-freeotp-to-andotp/)
+* **Language**: Python
+* **Created by**: [skorokithakis](https://github.com/skorokithakis) (see [#66](https://github.com/flocke/andOTP/issues/66))
+* **Requires**: access to a PC with ADB and Python 3
+* **Generates**: JSON files to be imported as backup in andOTP
+
 ## [freeotp-export](https://github.com/viljoviitanen/freeotp-export)
 * **Language**: JavaScript
 * **Created by**: [viljoviitanen](https://github.com/viljoviitanen)
-* **Requires**: a rooted phone or access to a PC with ADB
+* **Requires**: a rooted phone **or** access to a PC with ADB
 * **Generates**: QR codes to be scanned by andOTP
