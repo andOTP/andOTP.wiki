@@ -22,7 +22,7 @@
 
 **Never store `K2` directly!**
 
-# TODO (target v0.3.0)
+# TODO (target v0.4.0)
 
 - [ ] Implement function to generate `K2` and `K3` from a password
 - [ ] Implement function to verify an entered password against `K3` and decrypt `K1`
