@@ -1,4 +1,3 @@
-# Encryption details
 ## Encrypted data files
 
 1. Randomly generated key `K1` and `IV` used to encrypt data files
