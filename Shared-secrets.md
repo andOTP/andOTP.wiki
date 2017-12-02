@@ -19,7 +19,7 @@ On this page I try to collect ways to get the shared secret for such accounts so
   5. Run `bna --new` to create a new authenticator and enter the serial it prints on the website
   6. Run `bna` without arguments to generate a code and enter that as well
   7. Check the box to verify that you want to enter a token every time you login
-  8. You should get a message confirming the authenticator was added
+  8. You should get a message confirming the authenticator was added after finishing
   9. Run `bna --otpauth-url` to get your account in UriKey format
   10. Run `bna --otpauth-url | qrencode -t UTF8` to encode the UriKey as QR code
   11. Scan the QR code with andOTP (or any other 2FA App)
