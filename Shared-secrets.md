@@ -16,7 +16,7 @@ On this page I try to collect ways to get the shared secret for such accounts so
   2. Click on [Set up your authenticator](https://us.battle.net/account/management/authenticator.html?authenticatorType=MA&ret=)
   3. Verify your account (e.g. by mail)
   4. Skip the download of the authenticator App by clicking on **Continue**
-  5. Run `bna --new` to create a new authenticator and enter the serial
+  5. Run `bna --new` to create a new authenticator and enter the serial on the website
   6. Run `bna` without arguments to generate a code and enter that as well
   7. Check the box to verify that you want to enter a token every time you login
   8. You should get a message confirming the authenticator was added
