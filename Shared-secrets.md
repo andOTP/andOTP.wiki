@@ -23,3 +23,22 @@ On this page I try to collect ways to get the shared secret for such accounts so
   9. Run `bna --otpauth-url` to get your account in UriKey format
   10. Run `bna --otpauth-url | qrencode -t UTF8` to encode the UriKey as QR code
   11. Scan the QR code with andOTP (or any other 2FA App)
+
+# Symantec VIP (e.g. PayPal)
+
+* **Tested on**: Linux (Arch Linux)
+* **Requirements**:
+  * Python
+  * [python-vipaccess](https://github.com/dlenski/python-vipaccess)
+  * [qrencode](https://fukuchi.org/works/qrencode/)
+* **Disclaimer**: This description was created for PayPal, it might slightly differ for other pages
+* **Short description**:
+  1. Log in to PayPal normally and then visit [this link](https://www.paypal.com/cgi-bin/webscr?cmd=_setup-security-key)
+  2. Select the second option "Activate your security key"
+  3. Run `vipaccess provision -p -t VSMT` in a terminal which will give you an `otpauth://...` URL and an ID that looks something like this: `VSMT12345678`
+  4. Copy the URL and run `qrencode -t UTF8 "otpauth://..."` to generate a QR code
+  5. Scan the QR code with andOTP (or any other 2FA App)
+  6. Copy the ID and paste it into the first field on the website
+  7. Wait for your 2FA App to generate two **consecutive** tokens and enter both in the remaining two fields
+  8. Hit **Activate** and you're done
+* **Full description / Source**: https://medium.com/@dubistkomisch/set-up-2fa-two-factor-authentication-for-paypal-with-google-authenticator-or-other-totp-client-60fee63bfa4f
