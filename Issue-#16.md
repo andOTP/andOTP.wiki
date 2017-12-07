@@ -5,3 +5,4 @@ Samsung Galaxy S5 (klte)     | LineageOS 14.1 | LOS                 | 20171130 |
 Motorola Moto G (XT1068)     | LineageOS 14.1 | LOS                 | 20171202 | None                      | PIN
 Motorola Nexus 6 (XT1100)    | LineageOS 14.1 | LOS                 | 20171125 | microG v0.2.4-105-gf289a13| PIN
 OnePlus One (bacon)          | LineageOS 14.1 | LOS                 | 20171204 | microG v0.2.4-105-gf289a13| PIN
+OnePlus 2 (oneplus2)         | LineageOS 14.1 | LOS                 | 20171201 | None                      | Password+Fingerprint
