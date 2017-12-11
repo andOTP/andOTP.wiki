@@ -43,5 +43,8 @@ Twitch | CC0-1.0 | | ✅
 
  * ArenaNet
  * Hurricane Electric
+ * Itch (https://itch.io/)
+ * Skrill (https://www.skrill.com/en/)
  * Teamviewer
  * Ubisoft
+ * Ubuntu (https://login.ubuntu.com/)
