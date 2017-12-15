@@ -10,3 +10,4 @@ OnePlus One (bacon)          | LineageOS 14.1 | LOS                 | 20171204 |
 Asus Zenfone 2 (Z00A)        | LineageOS 14.1 | LOS                 |          | microG                    | Pattern
 Honor 5x                     | LineageOS 14.1 | LOS                 |          | None                      | Pattern + Fingerprint
 Moto G4 Play (harpia)        | LineageOS 14.1 | LOS                 |          | None                      | Password
+Samsung Galaxy Note 3        | Stock          | AOSP                |          | Google (stock)            |
