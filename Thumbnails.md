@@ -45,7 +45,7 @@ Paypal | CC0-1.0 | | ✅
 [Slack](https://cdn.worldvectorlogo.com/logos/slack-1.svg) | CC0-1.0 | | ✅
 [Steam](https://github.com/gilbarbara/logos/blob/master/logos/steam.svg) | CC0-1.0 | | ✅
 Stripe | CC0-1.0 | | ✅
-[Teamviewer](https://upload.wikimedia.org/wikipedia/commons/8/8c/Antu_teamviewer.svg) | Public Domain | | PR #89
+[Teamviewer](https://kaymo75663.i.lithium.com/html/assets/teamviewer.svg) | | | PR #89
 Twitch | CC0-1.0 | | ✅
 [Twitter](https://upload.wikimedia.org/wikipedia/en/thumb/9/9f/Twitter_bird_logo_2012.svg) | CC0-1.0 | | ✅
 [Ubisoft](https://upload.wikimedia.org/wikipedia/en/a/a0/Ubisoft_2017.svg) | | | PR #89
