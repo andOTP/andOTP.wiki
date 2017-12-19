@@ -39,7 +39,7 @@ Twitch | CC0-1.0 | | ✅
 [Twitter](https://upload.wikimedia.org/wikipedia/en/thumb/9/9f/Twitter_bird_logo_2012.svg) | CC0-1.0 | | ✅
 [WordPress](https://en.m.wikipedia.org/wiki/WordPress.com#/media/File%3AWordPress_blue_logo.svg) | CC0-1.0 | | ✅
 
-# Need vector image
+# Thumbnail requests
 
  * ArenaNet
  * Hurricane Electric
