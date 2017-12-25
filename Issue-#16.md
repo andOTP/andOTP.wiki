@@ -13,3 +13,4 @@ Honor 5x                     | LineageOS 14.1 | LOS                 |          |
 Moto G4 Play (harpia)        | LineageOS 14.1 | LOS                 |          | None                      | Password
 Samsung Galaxy Note 3        | Stock          | AOSP                |          | Google (stock)            |
 BQ Aquaris E 4.5.            | Stock (Android 5.0)| AOSP            |          | Google (stock)            | PIN
+Nexus 4                      | LineageOS 14.1 | LOS                 | 20171221 | None                      | 4x4
