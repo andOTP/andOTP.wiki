@@ -22,6 +22,7 @@ Coinbase | | | ✅
 Digital Ocean | CC0-1.0 | | ✅
 Discord | CC0-1.0 | | ✅
 [Dropbox](https://upload.wikimedia.org/wikipedia/commons/3/3a/Dropbox_Logo_02.svg) | CC0-1.0 | | ✅
+[Email (Generic)](https://upload.wikimedia.org/wikipedia/commons/d/df/Aiga_mail.svg) | | |
 [Facebook](https://github.com/gilbarbara/logos/blob/master/logos/facebook.svg) | CC0-1.0 | | ✅
 [Git](https://github.com/gilbarbara/logos/blob/master/logos/git-icon.svg) | CC0-1.0 | generic | ✅
 [Github](https://github.com/gilbarbara/logos/blob/master/logos/github-icon.svg) | CC0-1.0 | | ✅
@@ -35,7 +36,9 @@ IFTTT | CC0-1.0 | | ✅
 Mailgun | CC0-1.0 | | ✅
 [Mastodon](https://ncloud.zaclys.com/index.php/s/EMpJSov2fSIW7TF) | | | ✅
 [Microsoft](https://github.com/gilbarbara/logos/blob/master/logos/microsoft.svg)| CC0-1.0 | only the icon | ✅
+[NAS (Generic)](http://www.webpatashala.com/free-icons/Icons8-Metro-Style-Icons/nas--Icon-13464.html) | CC | |
 [Nextcloud](https://ncloud.zaclys.com/index.php/s/YBL1rJtYlDyxvPL) | | | ✅
+[Nintendo](https://upload.wikimedia.org/wikipedia/commons/b/b3/Nintendo_red_logo.svg) | | |
 Origin | | | ✅
 Patroen | | | ✅
 Paypal | CC0-1.0 | | ✅
@@ -45,6 +48,7 @@ Paypal | CC0-1.0 | | ✅
 [Slack](https://cdn.worldvectorlogo.com/logos/slack-1.svg) | CC0-1.0 | | ✅
 [Steam](https://github.com/gilbarbara/logos/blob/master/logos/steam.svg) | CC0-1.0 | | ✅
 Stripe | CC0-1.0 | | ✅
+[Synology](https://upload.wikimedia.org/wikipedia/commons/4/48/Synology_Logo.svg) | | |
 [Teamviewer](https://kaymo75663.i.lithium.com/html/assets/teamviewer.svg) | | | ✅
 Twitch | CC0-1.0 | | ✅
 [Twitter](https://upload.wikimedia.org/wikipedia/en/thumb/9/9f/Twitter_bird_logo_2012.svg) | CC0-1.0 | | ✅
