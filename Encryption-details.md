@@ -9,21 +9,24 @@
 ## Generation of `K2` from a password
 
 1. Use [PBKDF2](http://en.wikipedia.org/wiki/PBKDF2) to generate a temporary key `Ktmp` from `PW` and `S`
-2. Split `Ktmp` into two single keys `K2` and `K3`
-3. Store `K3` and `S` in the preferences
+2. Split `Ktmp` into two single keys `K2'` and `K3`
+3. Use `K2'` as seed to generate `K2`
+4. Store `K3` and `S` in the preferences
 
 ## Validation of the password
 
 1. Use [PBKDF2](http://en.wikipedia.org/wiki/PBKDF2) to generate a temporary key `Ktmp` from the entered password and the stored salt `S`
-2. Split `Ktmp` into two single keys `K2` and `K3`
+2. Split `Ktmp` into two single keys `K2'` and `K3`
 3. Compare `K3` to the stored value
-4. Use the generated `K2` to decrypt `K1`
+4. Use `K2'` as seed to generate `K2`
+5. Use the generated `K2` to decrypt `K1`
 
-**Never store `K2` directly!**
+**Never store `K2'` directly!**
 
 # TODO (target v0.4.0)
 
-- [ ] Implement function to generate `K2` and `K3` from a password
-- [ ] Implement function to verify an entered password against `K3` and decrypt `K1`
-- [ ] Add functions to automatically migrate from the old SHA256-based password store to the new [PBKDF2](http://en.wikipedia.org/wiki/PBKDF2)-based one
+- [x] Implement function to generate `K2'` and `K3` from a password
+- [x] Implement function to verify an entered password against `K3` and return `K2'`
+- [x] Add functions to automatically migrate from the old SHA256-based password store to the new [PBKDF2](http://en.wikipedia.org/wiki/PBKDF2)-based one
+- [ ] Add functions to generate `K2` from `K2'`
 - [ ] Add an option for the user to switch from the default KeyStore-based storage to the password based one
