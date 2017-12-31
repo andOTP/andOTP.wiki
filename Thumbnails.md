@@ -3,7 +3,7 @@
 Here you can request thumbnails to be included in andOTP. Just edit this page and add your request to the list (preferably with a link to the page).
 If you want to contribute even more please also add a **link to a suitable vector image** that we can use to save us some time.
 
-Also please bump issue #73 (no need to re-open it).
+Also please bump issue [#73](https://github.com/andOTP/andOTP/issues/73) (no need to re-open it).
 
 # Already included
 
