@@ -12,10 +12,13 @@ AngelList | CC0-1.0 | | ✅
 Apple | CC0-1.0 | | ✅
 [ArenaNet](https://account.staticwars.com/img/logo-black.74bb0d01.svg) | | | ✅
 [BattleNet / Blizzard](https://visualpharm.com/assets/183/Battle.net-595b40b65ba036ed117d3c21.svg) | | | ✅
+Binance | | | ✅ PR97
 [Bitbucket](https://github.com/gilbarbara/logos/blob/master/logos/bitbucket.svg) | CC0-1.0 | | ✅
 Bitcoin | CC0-1.0 | | ✅
 Bitstamp | | | 🔶 **(bitmap-only)**
+Bittrex | | | ✅ PR97
 [Bitwarden](https://ncloud.zaclys.com/index.php/s/kb74znzGX10e3Bn) | | | 🔶 **(bitmap-only)**
+Blockchain Info | | | ✅ PR97
 Cloudflare | CC0-1.0  | | ✅
 Coinbase | | | ✅
 [Cozycloud](https://ncloud.zaclys.com/index.php/s/B6YH9x2caGPRyPL) | | | ✅
@@ -29,10 +32,13 @@ Discord | CC0-1.0 | | ✅
 [GitLab](https://github.com/gilbarbara/logos/blob/master/logos/gitlab.svg) | CC0-1.0 | | ✅
 [Google](https://github.com/gilbarbara/logos/blob/master/logos/google-icon.svg) | CC0-1.0 | | ✅
 [Hurricane Electric](https://upload.wikimedia.org/wikipedia/commons/d/d8/Hurricane_Electric_logo.png) | Public Domain | | 🔶 **(bitmap-only)**
+Iconomi | | | ✅ PR97
 IFTTT | CC0-1.0 | | ✅
 [Itch](https://itch.io/static/images/logo-black-new.svg) | | | ✅
 [Kickstarter](https://github.com/gilbarbara/logos/blob/master/logos/kickstarter.svg) | CC0-1.0 | | ✅
+Kucoin | | | ✅ PR97
 [LastPass](https://lastpass.com/press-room/) | | | ✅
+Liqui | | | ✅ PR97
 Mailgun | CC0-1.0 | | ✅
 [Mastodon](https://ncloud.zaclys.com/index.php/s/EMpJSov2fSIW7TF) | | | ✅
 [Microsoft](https://github.com/gilbarbara/logos/blob/master/logos/microsoft.svg)| CC0-1.0 | only the icon | ✅
