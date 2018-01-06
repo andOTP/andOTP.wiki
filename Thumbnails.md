@@ -33,6 +33,7 @@ Discord | CC0-1.0 | | ✅
 [Github](https://github.com/gilbarbara/logos/blob/master/logos/github-icon.svg) | CC0-1.0 | | ✅
 [GitLab](https://github.com/gilbarbara/logos/blob/master/logos/gitlab.svg) | CC0-1.0 | | ✅
 [Google](https://github.com/gilbarbara/logos/blob/master/logos/google-icon.svg) | CC0-1.0 | | ✅
+[Godaddy](https://godaddy.com) | CC0-1.0 | | ✅
 [Hurricane Electric](https://upload.wikimedia.org/wikipedia/commons/d/d8/Hurricane_Electric_logo.png) | Public Domain | | 🔶 **(bitmap-only)**
 Iconomi | | | PR97
 IFTTT | CC0-1.0 | | ✅
@@ -50,6 +51,7 @@ Mailgun | CC0-1.0 | | ✅
 Origin | | | ✅
 Patroen | | | ✅
 Paypal | CC0-1.0 | | ✅
+[Payza](https://payza.com) | | | ✅
 [Protonmail](https://ncloud.zaclys.com/index.php/s/UcI9pbijdxee4RQ) | | | ✅
 [RSS-Feeds](https://de.m.wikipedia.org/wiki/RSS_(Web-Feed)#/media/Datei%3AFeed-icon.svg) | | | ✅
 [Skrill](https://www.skrill.com/fileadmin/templates/images/skrill-logo-gradient.svg) | | | ✅
