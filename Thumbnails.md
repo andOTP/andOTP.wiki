@@ -33,7 +33,7 @@ Discord | CC0-1.0 | | ✅
 [Github](https://github.com/gilbarbara/logos/blob/master/logos/github-icon.svg) | CC0-1.0 | | ✅
 [GitLab](https://github.com/gilbarbara/logos/blob/master/logos/gitlab.svg) | CC0-1.0 | | ✅
 [Google](https://github.com/gilbarbara/logos/blob/master/logos/google-icon.svg) | CC0-1.0 | | ✅
-[Godaddy](https://godaddy.com) | CC0-1.0 | | 
+[Godaddy](https://godaddy.com) | | | 
 [Hurricane Electric](https://upload.wikimedia.org/wikipedia/commons/d/d8/Hurricane_Electric_logo.png) | Public Domain | | 🔶 **(bitmap-only)**
 Iconomi | | | PR97
 IFTTT | CC0-1.0 | | ✅
