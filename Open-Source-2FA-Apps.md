@@ -1,5 +1,5 @@
 # Linux
 ### [OTPClient](https://github.com/paolostivanin/OTPClient)
-* Simple GTK3 client
-* Supports TOTP and HOTP
-* Can import andOTP backups
+* **Description**: Simple GTK3 client
+* **Supported formats**: TOTP and HOTP
+* **Special features**: can import andOTP backup files
