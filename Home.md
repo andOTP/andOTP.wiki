@@ -1,7 +1,7 @@
 # Welcome to the andOTP wiki!
 
 Here you can
- * check out other [great open source 2FA Apps](https://github.com/andOTP/andOTP/wiki/Open-Source-2FA-Apps)
+ * check out other [great open source 2FA Apps](https://github.com/andOTP/andOTP/wiki/Open-Source-2FA-Apps) (also for different platforms)
  * check out ways to [migrate from other 2FA Apps to andOTP](https://github.com/andOTP/andOTP/wiki/Migration)
  * check out ways to [get the shared secrets for accounts that don't officially support normal 2FA Apps](https://github.com/andOTP/andOTP/wiki/Shared-secrets)
  * learn about the [Special features](https://github.com/andOTP/andOTP/wiki/Special-features)
