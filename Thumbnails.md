@@ -48,7 +48,7 @@ Mailgun | ✅ | v0.3.1
 Mastodon | ✅ | v0.3.1
 Microsoft | ✅ | v0.3.1
 Mixer | ✅ | v0.4.0
-NAS (generic) | |
+NAS (generic) | ✅ | v0.4.0
 Nextcloud | ✅ | v0.3.1
 Nintendo | ✅ | v0.4.0
 Origin | ✅ | v0.3.1
