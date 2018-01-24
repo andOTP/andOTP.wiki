@@ -4,6 +4,7 @@ Here you can request thumbnails to be included in andOTP. Just edit this page an
 Also please bump issue [#73](https://github.com/andOTP/andOTP/issues/73) (no need to re-open it).
 
  * Payza
+ * **add new request here**
 
 # Already included
 
