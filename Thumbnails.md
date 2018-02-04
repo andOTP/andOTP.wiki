@@ -58,7 +58,7 @@ NAS (generic) | ✅ | v0.4.0
 Nextcloud | ✅ | v0.3.1
 Nintendo | ✅ | v0.4.0
 Origin | ✅ | v0.3.1
-Patroen | ✅ | v0.4.0
+Patreon | ✅ | v0.4.0
 Paypal | ✅ | v0.3.1
 Protonmail | ✅ | v0.3.1
 RSS (generic) | ✅ | v0.3.1
