@@ -16,3 +16,4 @@ BQ Aquaris E 4.5.            | Stock (Android 5.0)| AOSP            |          |
 Nexus 4                      | LineageOS 14.1 | LOS                 | 20171221 | None                      | 4x4
 Samsung Galaxy Note 4        | LineageOS 14.1 | LOS                 | 20171221 | microG v0.2.4-107-g0596d2c| PIN
 [Samsung Galaxy S4](https://wiki.lineageos.org/devices/jfltexx) | LineageOS 14.1 | LOS | 20171213 | None   | PIN |
+Asus Zenfone 2 Z00AD (.198)  | Stock          | ????                |          | None                      | PIN / None |
