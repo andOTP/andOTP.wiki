@@ -9,7 +9,10 @@ Also please bump issue [#73](https://github.com/andOTP/andOTP/issues/73) (no nee
    * Link to grey icon: https://www.dropbox.com/s/do86clhgyuthesa/icons8-evernote-filled_grey.svg?dl=0
  * Amazon (already included, but suggested icon below is more square and thus scales better)
    * Link to svg: https://www.dropbox.com/s/rmckbeq5ozlxwvt/icons8-amazon.svg?dl=0
- * **add new request here**
+ * Kraken.com 
+   * Link to .ico: https://www.kraken.com/img/favicon.ico
+ * Namecheap
+   * Link to .png: https://www.namecheap.com/blog/wp-content/themes/namecheap/images/logo.png
 
 # Already included
 
