@@ -13,6 +13,9 @@ Also please bump issue [#73](https://github.com/andOTP/andOTP/issues/73) (no nee
    * Link to .ico: https://www.kraken.com/img/favicon.ico
  * Namecheap
    * Link to .png: https://www.namecheap.com/blog/wp-content/themes/namecheap/images/logo.png
+* Rackspace
+   * Link to .svg: https://worldvectorlogo.com/download/rackspace.svg
+   * Link to .png: https://github.com/mailgun/media/blob/master/Rackspace_Icon.png
 
 # Already included
 
