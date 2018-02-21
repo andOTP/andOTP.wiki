@@ -60,6 +60,7 @@ Origin | ✅ | v0.3.1
 Patreon | ✅ | v0.4.0
 Paypal | ✅ | v0.3.1
 Protonmail | ✅ | v0.3.1
+Rackspace | ✅ | v0.4.1
 RSS (generic) | ✅ | v0.3.1
 Seafile | 🔶 **(bitmap-only)** | v0.4.0
 Skrill | ✅ | v0.4.0
