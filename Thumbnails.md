@@ -12,6 +12,9 @@ Also please bump issue [#73](https://github.com/andOTP/andOTP/issues/73) (no nee
 
 # Already included
 
+ * ✅ = included as vector graphic
+ * 🔶 = included as bitmap (not ideal)
+
 Thumbnail | Status | Since
 --------- | ------ | -----
 Amazon| ✅ | v0.3.1
@@ -22,9 +25,9 @@ BattleNet / Blizzard| ✅ | v0.3.1
 Binance | ✅ | v0.4.0
 Bitbucket | ✅ | v0.3.1
 Bitcoin | ✅ | v0.3.1
-Bitstamp | 🔶 **(bitmap-only)** | v0.3.1
+Bitstamp | 🔶 | v0.3.1
 Bittrex | ✅ | v0.4.0
-Bitwarden | 🔶 **(bitmap-only)** | v0.3.1
+Bitwarden | 🔶 | v0.3.1
 Blockchain Info | ✅ | v0.4.0
 Cloudflare | ✅ | v0.3.1
 Coinbase | ✅ | v0.3.1
@@ -62,7 +65,7 @@ Paypal | ✅ | v0.3.1
 Protonmail | ✅ | v0.3.1
 Rackspace | ✅ | v0.4.1
 RSS (generic) | ✅ | v0.3.1
-Seafile | 🔶 **(bitmap-only)** | v0.4.0
+Seafile | 🔶 | v0.4.0
 Skrill | ✅ | v0.4.0
 Slack | ✅ | v0.3.1
 Steam | ✅ | v0.3.1
