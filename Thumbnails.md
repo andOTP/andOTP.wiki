@@ -9,9 +9,6 @@ Also please bump issue [#73](https://github.com/andOTP/andOTP/issues/73) (no nee
    * Link to grey icon: https://www.dropbox.com/s/do86clhgyuthesa/icons8-evernote-filled_grey.svg?dl=0
  * Kraken.com 
    * Link to .ico: https://www.kraken.com/img/favicon.ico
- * Rackspace
-   * Link to .svg: https://worldvectorlogo.com/download/rackspace.svg
-   * Link to .png: https://github.com/mailgun/media/blob/master/Rackspace_Icon.png
 
 # Already included
 
