@@ -36,6 +36,7 @@ Blockchain Info | ✅ | v0.4.0
 Cloudflare | ✅ | v0.3.1
 Coinbase | ✅ | v0.3.1
 Cozycloud| ✅ | v0.3.1
+Degiro | ✅ | **v0.4.1**
 Digital Ocean | ✅ | v0.3.1
 Discord | ✅ | v0.3.1
 Dropbox | ✅ | v0.3.1
@@ -48,6 +49,7 @@ Gitea | ✅ | v0.4.0
 Google | ✅ | v0.3.1
 Godaddy | ✅ | v0.4.0
 HackerOne | ✅ | v0.3.1
+HMRC | ✅ | **v0.4.1**
 Hurricane Electric | ✅ | v0.4.0
 Iconomi | ✅ | v0.4.0
 IFTTT | ✅ | v0.3.1
