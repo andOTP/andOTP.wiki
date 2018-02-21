@@ -7,11 +7,9 @@ Also please bump issue [#73](https://github.com/andOTP/andOTP/issues/73) (no nee
  * Evernote (SVG Icons from icon8.com, colors taken from Evernote Press materials)
    * Link to green icon (preferred): https://www.dropbox.com/s/5qg6hkvupjch0c3/icons8-evernote-filled.svg?dl=0
    * Link to grey icon: https://www.dropbox.com/s/do86clhgyuthesa/icons8-evernote-filled_grey.svg?dl=0
- * Amazon (already included, but suggested icon below is more square and thus scales better)
-   * Link to svg: https://www.dropbox.com/s/rmckbeq5ozlxwvt/icons8-amazon.svg?dl=0
  * Kraken.com 
    * Link to .ico: https://www.kraken.com/img/favicon.ico
-* Rackspace
+ * Rackspace
    * Link to .svg: https://worldvectorlogo.com/download/rackspace.svg
    * Link to .png: https://github.com/mailgun/media/blob/master/Rackspace_Icon.png
 
