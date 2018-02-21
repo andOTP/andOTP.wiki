@@ -12,8 +12,12 @@ Also please bump issue [#73](https://github.com/andOTP/andOTP/issues/73) (no nee
 
 # Already included
 
+**Status**:
  * ✅ = included as vector graphic
  * 🔶 = included as bitmap (needs to be replaced at some point)
+
+**Since**:
+ * **bold** = not yet released
 
 Thumbnail | Status | Since
 --------- | ------ | -----
@@ -63,7 +67,7 @@ Origin | ✅ | v0.3.1
 Patreon | ✅ | v0.4.0
 Paypal | ✅ | v0.3.1
 Protonmail | ✅ | v0.3.1
-Rackspace | ✅ | v0.4.1
+Rackspace | ✅ | **v0.4.1**
 RSS (generic) | ✅ | v0.3.1
 Seafile | 🔶 | v0.4.0
 Skrill | ✅ | v0.4.0
