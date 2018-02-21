@@ -13,7 +13,7 @@ Also please bump issue [#73](https://github.com/andOTP/andOTP/issues/73) (no nee
 # Already included
 
  * ✅ = included as vector graphic
- * 🔶 = included as bitmap (not ideal)
+ * 🔶 = included as bitmap (needs to be replaced at some point)
 
 Thumbnail | Status | Since
 --------- | ------ | -----
