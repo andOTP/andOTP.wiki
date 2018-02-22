@@ -9,6 +9,8 @@ Also please bump issue [#73](https://github.com/andOTP/andOTP/issues/73) (no nee
    * Link to grey icon: https://www.dropbox.com/s/do86clhgyuthesa/icons8-evernote-filled_grey.svg?dl=0
  * Kraken.com 
    * Link to .ico: https://www.kraken.com/img/favicon.ico
+ * Linode
+   * Link to .svg: https://www.linode.com/media/images/header/linode-logo.svg
 
 # Already included
 
