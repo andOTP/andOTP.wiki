@@ -11,6 +11,9 @@ Also please bump issue [#73](https://github.com/andOTP/andOTP/issues/73) (no nee
    * Link to .ico: https://www.kraken.com/img/favicon.ico
  * Linode
    * Link to .svg: https://www.linode.com/media/images/header/linode-logo.svg
+ * Standard Notes
+   * Link to .svg: https://www.dropbox.com/s/1zyxu3o1dmncp3w/standardnotes.svg?dl=0
+   * Source: https://github.com/standardnotes/forum/issues/168
 
 # Already included
 
