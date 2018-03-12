@@ -52,7 +52,7 @@ Gitea | ✅ | v0.4.0
 Google | ✅ | v0.3.1
 Godaddy | ✅ | v0.4.0
 HackerOne | ✅ | v0.3.1
-HMRC | ✅ | **v0.4.1**
+HMRC | ✅ | v0.5.0
 Hurricane Electric | ✅ | v0.4.0
 Iconomi | ✅ | v0.4.0
 IFTTT | ✅ | v0.3.1
@@ -86,5 +86,5 @@ Twitch | ✅ | v0.3.1
 Twitter | ✅ | v0.3.1
 Ubisoft | ✅ | v0.4.0
 Ubuntu | ✅ | v0.4.0
-Vultr | ✅ | **v0.4.1**
+Vultr | ✅ | v0.5.0
 WordPress | ✅ | v0.3.1
