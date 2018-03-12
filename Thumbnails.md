@@ -4,9 +4,6 @@ Here you can request thumbnails to be included in andOTP. Just edit this page an
 Also please bump issue [#73](https://github.com/andOTP/andOTP/issues/73) (no need to re-open it).
 
  * Payza
- * Evernote (SVG Icons from icon8.com, colors taken from Evernote Press materials)
-   * Link to green icon (preferred): https://www.dropbox.com/s/5qg6hkvupjch0c3/icons8-evernote-filled.svg?dl=0
-   * Link to grey icon: https://www.dropbox.com/s/do86clhgyuthesa/icons8-evernote-filled_grey.svg?dl=0
  * Kraken.com 
    * Link to .ico: https://www.kraken.com/img/favicon.ico
  * Linode
@@ -41,11 +38,12 @@ Blockchain Info | ✅ | v0.4.0
 Cloudflare | ✅ | v0.3.1
 Coinbase | ✅ | v0.3.1
 Cozycloud| ✅ | v0.3.1
-Degiro | ✅ | **v0.4.1**
+Degiro | ✅ | v0.5.0
 Digital Ocean | ✅ | v0.3.1
 Discord | ✅ | v0.3.1
 Dropbox | ✅ | v0.3.1
 Email (generic) | ✅ | v0.4.0
+Evernote | ✅ | v0.5.0
 Facebook | ✅ | v0.3.1
 Git (generic) | ✅ | v0.3.1
 Github | ✅ | v0.3.1
@@ -74,7 +72,7 @@ Origin | ✅ | v0.3.1
 Patreon | ✅ | v0.4.0
 Paypal | ✅ | v0.3.1
 Protonmail | ✅ | v0.3.1
-Rackspace | ✅ | **v0.4.1**
+Rackspace | ✅ | v0.5.0
 RSS (generic) | ✅ | v0.3.1
 Seafile | 🔶 | v0.4.0
 Skrill | ✅ | v0.4.0
