@@ -12,6 +12,8 @@ Also please bump issue [#73](https://github.com/andOTP/andOTP/issues/73) (no nee
  * Localbitcoins.com
    * Raster logo: https://localbitcoins.com/cached-static/img/lbc_pin_100.ce242dbebaf8.png
    * I've requested a vector image from their support team, if they provide it I will update the link.
+ * Tutanota.com
+   * Link to .svg: https://raw.githubusercontent.com/tutao/tutanota/master/resources/favicon/logo-favicon.svg
 
 # Already included
 
