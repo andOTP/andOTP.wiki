@@ -2,7 +2,7 @@
 
 Here you can request thumbnails to be included in andOTP. Just edit this page and add your request to the list (**just below this text, not the table**), please also add a **link to a suitable vector image** that we can use to save us some time. Requests without vector graphics will take a lot longer since we don't have a lot of time to spend on searching for suitable images ourselves.
 
-After you added your request please bump issue [#73](https://github.com/andOTP/andOTP/issues/73) (no need to re-open it).
+After you added your request please bump issue [#73](https://github.com/andOTP/andOTP/issues/73) (no need to re-open it) to notify us.
 
  * Payza
  * Kraken.com 
