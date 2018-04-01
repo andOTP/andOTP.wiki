@@ -17,6 +17,8 @@ After you added your request please bump issue [#73](https://github.com/andOTP/a
    * Link to .svg: https://raw.githubusercontent.com/tutao/tutanota/master/resources/favicon/logo-favicon.svg
  * Rockstar Games
    * Link to .svg: https://upload.wikimedia.org/wikipedia/commons/5/53/Rockstar_Games_Logo.svg
+ * Localmonero.co
+   * Link to .svg: https://svgshare.com/i/65G.svg
 
 # Already included
 
