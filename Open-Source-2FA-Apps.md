@@ -6,6 +6,11 @@ On this page I aim to collect open source 2FA applications for different platfor
 * **Supported formats**: TOTP and HOTP
 * **Special features**: can import andOTP backup files
 
+### [oathtool](https://www.nongnu.org/oath-toolkit/index.html)
+* **Description**: C based command line based tool for handling OTP authentication
+* **Supported formats**: TOTP (RFC6238), HOTP (RFC4226), PSKC (RFC 6030)
+* **Special features**: PAM module (pam_oath) 
+
 # Windows
 ### [WinAuth](https://winauth.github.io/winauth/index.html)
 * **Description**: Portable open-source Authenticator for Windows
