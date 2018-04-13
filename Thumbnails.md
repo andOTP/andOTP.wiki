@@ -19,6 +19,12 @@ After you added your request please bump issue [#73](https://github.com/andOTP/a
    * Link to .svg: https://upload.wikimedia.org/wikipedia/commons/5/53/Rockstar_Games_Logo.svg
  * Localmonero.co
    * Link to .svg: https://svgshare.com/i/65G.svg
+ * Bitwala
+   * Link to .svg: https://drive.google.com/file/d/1a0ST-RHJGH00m3JNHu-3F_0rMKGsFDaN/view?usp=sharing
+ * BitPanda
+   * Link to .svg: https://www.bitpanda.com/img/logo-bitpanda-white.svg
+ * HitBTC
+   * Link to .svg: https://cryptocoincharts.info/img/exchanges/hitbtc.svg
 
 # Already included
 
