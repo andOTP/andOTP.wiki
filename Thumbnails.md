@@ -26,7 +26,7 @@ After you added your request please bump issue [#73](https://github.com/andOTP/a
  * HitBTC
    * Link to .svg: https://cryptocoincharts.info/img/exchanges/hitbtc.svg
  * Cex.IO
-   * Lşnk to .svg: https://upload.wikimedia.org/wikipedia/en/5/5e/CEX.IO_Bitcoin_Exchange_logo.svg
+   * Link to .svg: https://upload.wikimedia.org/wikipedia/en/5/5e/CEX.IO_Bitcoin_Exchange_logo.svg
 
 # Already included
 
