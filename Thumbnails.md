@@ -27,6 +27,8 @@ After you added your request please bump issue [#73](https://github.com/andOTP/a
    * Link to .svg: https://cryptocoincharts.info/img/exchanges/hitbtc.svg
  * Cex.IO
    * Link to .svg: https://upload.wikimedia.org/wikipedia/en/5/5e/CEX.IO_Bitcoin_Exchange_logo.svg
+ * Ubiquiti Networks
+   * Link to .svg: https://ptpb.pw/Df4X.svg
 
 # Already included
 
