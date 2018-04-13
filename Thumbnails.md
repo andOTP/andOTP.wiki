@@ -29,6 +29,10 @@ After you added your request please bump issue [#73](https://github.com/andOTP/a
    * Link to .svg: https://upload.wikimedia.org/wikipedia/en/5/5e/CEX.IO_Bitcoin_Exchange_logo.svg
  * Ubiquiti Networks
    * Link to .svg: https://ptpb.pw/Df4X.svg
+ * Wikimedia Foundation
+   * Link to .svg: https://upload.wikimedia.org/wikipedia/commons/8/81/Wikimedia-logo.svg
+ * Miraheze
+   * Link to .svg: https://static.miraheze.org/metawiki/3/35/Miraheze_Logo.svg
 
 # Already included
 
