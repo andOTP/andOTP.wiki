@@ -35,6 +35,8 @@ After you added your request please bump issue [#73](https://github.com/andOTP/a
    * Link to .svg: https://static.miraheze.org/metawiki/3/35/Miraheze_Logo.svg
  * Sync.com
    * Link to .svg: https://svgshare.com/i/6EX.svg
+ * Backblaze
+   * Link to .svg: https://svgshare.com/i/6KW.svg
 
 # Already included
 
