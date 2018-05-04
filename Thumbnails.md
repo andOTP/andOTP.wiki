@@ -37,6 +37,10 @@ After you added your request please bump issue [#73](https://github.com/andOTP/a
    * Link to .svg: https://svgshare.com/i/6EX.svg
  * Backblaze
    * Link to .svg: https://svgshare.com/i/6KW.svg
+ * mailbox.org
+   * Link to .svg: http://franz-app.s3-website.eu-central-1.amazonaws.com/recipes/dist/mailbox.org/src/icon.svg
+ * INWX
+   * Link to .jpg: https://pbs.twimg.com/profile_images/888048396111446016/x3VMlntO_400x400.jpg
 
 # Already included
 
