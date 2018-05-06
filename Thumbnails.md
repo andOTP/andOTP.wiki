@@ -41,6 +41,10 @@ After you added your request please bump issue [#73](https://github.com/andOTP/a
    * Link to .svg: http://franz-app.s3-website.eu-central-1.amazonaws.com/recipes/dist/mailbox.org/src/icon.svg
  * INWX
    * Link to .jpg: https://pbs.twimg.com/profile_images/888048396111446016/x3VMlntO_400x400.jpg
+ * Scaleway
+   * Link to .svg: https://www.scaleway.com/assets/images/illustrations/scw-logo-large-purple.svg
+   * Link to .svg (square): https://www.scaleway.com/assets/images/illustrations/scw-logo-small-purple.svg
+   * Source: https://www.scaleway.com/about/
 
 # Already included
 
