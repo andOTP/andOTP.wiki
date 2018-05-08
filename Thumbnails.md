@@ -55,6 +55,8 @@ After you added your request please bump issue [#73](https://github.com/andOTP/a
    * Link to .svg: https://upload.wikimedia.org/wikipedia/commons/d/dd/Microsoft_Office_2013_logo.svg
  * Trello
    * Link to download page (contains logo in multiple formats including .svg): https://trello.com/about/logo
+ * Wallabag
+   * Link to .svg: https://github.com/wallabag/logo/blob/master/_default/icon/svg/logo-icon-bg-black.svg
 
 # Already included
 
