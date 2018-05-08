@@ -57,6 +57,7 @@ After you added your request please bump issue [#73](https://github.com/andOTP/a
    * Link to download page (contains logo in multiple formats including .svg): https://trello.com/about/logo
  * Wallabag
    * Link to .svg: https://github.com/wallabag/logo/blob/master/_default/icon/svg/logo-icon-bg-black.svg
+ * Sourceforge
 
 # Already included
 
