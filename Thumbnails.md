@@ -49,6 +49,12 @@ After you added your request please bump issue [#73](https://github.com/andOTP/a
    * Link to .png: https://www.fastmail.com/about/logos/blue-on-transparent.png
  * Gandi.net
    * Link to .svg: https://www.vectorlogo.zone/logos/gandi/gandi-icon.svg
+ * Adobe
+   * Link to .svg: https://vignette.wikia.nocookie.net/logopedia/images/0/0f/Adobe_symbol.svg/revision/latest?cb=20170206121117
+ * Office365
+   * Link to .svg: https://upload.wikimedia.org/wikipedia/commons/d/dd/Microsoft_Office_2013_logo.svg
+ * Trello
+   * Link to download page (contains logo in multiple formats including .svg): https://trello.com/about/logo
 
 # Already included
 
