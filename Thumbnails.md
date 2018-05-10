@@ -58,6 +58,10 @@ After you added your request please bump issue [#73](https://github.com/andOTP/a
  * Wallabag
    * Link to .svg: https://github.com/wallabag/logo/blob/master/_default/icon/svg/logo-icon-bg-black.svg
  * Sourceforge
+ * Atlassian (Bitbucket Parent Company)
+   * .svg (black/white)(1.0K): https://wac-cdn.atlassian.com/assets/img/favicons/atlassian/safari-pinned-tab.svg
+   * .png (coloured)(3.6K): https://wac-cdn.atlassian.com/assets/img/favicons/atlassian/apple-touch-icon-72x72.png
+
 
 # Already included
 
