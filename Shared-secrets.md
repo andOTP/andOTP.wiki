@@ -42,3 +42,20 @@ On this page I try to collect ways to get the shared secret for such accounts so
   7. Wait for your 2FA App to generate two **consecutive** tokens and enter both in the remaining two fields
   8. Hit **Activate** and you're done
 * **Full description / Source**: https://medium.com/@dubistkomisch/set-up-2fa-two-factor-authentication-for-paypal-with-google-authenticator-or-other-totp-client-60fee63bfa4f
+
+# twitch.tv
+
+* **Tested on**: Windows 10 (1803) / Chrome Version 66.0.3359.139 (Official Build) (64-bit)
+* **Requirements**:
+  * Chrome
+  * [AuthyToOtherAuthenticator.md](https://gist.github.com/gboudreau/94bb0c11a6209c82418d01a59d958c93)
+* **Disclaimer**: This is just one way of extracting codes from Authy, more information can be found on the migration page
+* **Short description**:
+  1. Log in to twitch.tv normally and then activate 2FA in account settings (this will forcefully sign you up with Authy)
+  2. Configure and test 2FA with Authy
+  3. Install Authy Chrome plugin found [here](https://chrome.google.com/webstore/detail/authy/gaedmjdfmmahhbjefcbgaolhhanlaolb?hl=en)
+  4. Enable Developer mode in extensions [here](chrome://extensions)
+  5. Find Authy in your extensions and click main.html
+  6. You should be presented with Chrome's developer tools with the Console tab open. If not change to the Console tab
+  7. Paste the AuthyToOtherAuthenticator code into the console. This should output your shared secret
+  * **Full description / Source**: https://gist.github.com/gboudreau/94bb0c11a6209c82418d01a59d958c93
