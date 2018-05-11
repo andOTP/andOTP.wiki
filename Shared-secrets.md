@@ -54,7 +54,7 @@ On this page I try to collect ways to get the shared secret for such accounts so
   1. Log in to twitch.tv normally and then activate 2FA in account settings (this will forcefully sign you up with Authy)
   2. Configure and test 2FA with Authy
   3. Install Authy Chrome plugin found [here](https://chrome.google.com/webstore/detail/authy/gaedmjdfmmahhbjefcbgaolhhanlaolb?hl=en)
-  4. Enable Developer mode in extensions [here](chrome://extensions)
+  4. Enable Developer mode in extensions (chrome://extensions)
   5. Find Authy in your extensions and click main.html
   6. You should be presented with Chrome's developer tools with the Console tab open. If not change to the Console tab
   7. Paste the AuthyToOtherAuthenticator code into the console. This should output your shared secret
