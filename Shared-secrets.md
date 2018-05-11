@@ -58,4 +58,4 @@ On this page I try to collect ways to get the shared secret for such accounts so
   5. Find Authy in your extensions and click main.html
   6. You should be presented with Chrome's developer tools with the Console tab open. If not change to the Console tab
   7. Paste the AuthyToOtherAuthenticator code into the console. This should output your shared secret
-  * **Full description / Source**: https://gist.github.com/gboudreau/94bb0c11a6209c82418d01a59d958c93
+* **Full description / Source**: https://gist.github.com/gboudreau/94bb0c11a6209c82418d01a59d958c93
