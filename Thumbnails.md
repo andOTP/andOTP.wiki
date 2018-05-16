@@ -45,6 +45,9 @@ After you added your request please bump issue [#73](https://github.com/andOTP/a
    * Link to .svg: https://www.scaleway.com/assets/images/illustrations/scw-logo-large-purple.svg
    * Link to .svg (square): https://www.scaleway.com/assets/images/illustrations/scw-logo-small-purple.svg
    * Source: https://www.scaleway.com/about/
+* Sophos
+  * Link to .svg: https://upload.wikimedia.org/wikipedia/commons/7/78/Sophos_logo.svg
+  * Source: https://commons.wikimedia.org/wiki/File:Sophos_logo.svg
  * FastMail
    * Link to .png: https://www.fastmail.com/about/logos/blue-on-transparent.png
  * Gandi.net
