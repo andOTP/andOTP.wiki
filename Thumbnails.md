@@ -63,6 +63,12 @@ After you added your request please bump issue [#73](https://github.com/andOTP/a
    * .png (coloured)(3.6K): https://wac-cdn.atlassian.com/assets/img/favicons/atlassian/apple-touch-icon-72x72.png
  * Debian
    * Link to .svg: https://www.debian.org/logos/openlogo-nd.svg
+ * ConnectWise Manage
+   * Link to .svg: https://drive.google.com/open?id=1D2WNsleK9SZ2PjhImO2Wvh4NluwlzsN5
+ * Team Password Manager
+   * Link to .svg: https://drive.google.com/open?id=1ixZ9iOc4Sb8RY0TZl8MmhsBw18MvtvCx
+ * Cloud Native
+   * Link to .svg: https://drive.google.com/open?id=1469Sdx0BpYmELwQq7olD9wqrj6Hz5NJH
 
 
 # Already included
