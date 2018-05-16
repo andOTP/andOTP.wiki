@@ -5,8 +5,6 @@
 I will try my best to add the current requests
 
  * Payza
- * Kraken.com 
-   * Link to .svg: https://cdn.worldvectorlogo.com/logos/kraken-2.svg
  * Standard Notes
    * Link to .svg: https://www.dropbox.com/s/1zyxu3o1dmncp3w/standardnotes.svg?dl=0
    * Source: https://github.com/standardnotes/forum/issues/168
@@ -19,22 +17,12 @@ I will try my best to add the current requests
    * Link to .svg: https://upload.wikimedia.org/wikipedia/commons/5/53/Rockstar_Games_Logo.svg
  * Localmonero.co
    * Link to .svg: https://svgshare.com/i/65G.svg
- * Bitwala
-   * Link to .svg: https://drive.google.com/file/d/1a0ST-RHJGH00m3JNHu-3F_0rMKGsFDaN/view?usp=sharing
- * BitPanda
-   * Link to .svg: https://www.bitpanda.com/img/logo-bitpanda-white.svg
  * HitBTC
    * Link to .svg: https://cryptocoincharts.info/img/exchanges/hitbtc.svg
- * Cex.IO
-   * Link to .svg: https://upload.wikimedia.org/wikipedia/en/5/5e/CEX.IO_Bitcoin_Exchange_logo.svg
  * Ubiquiti Networks
    * Link to .svg: https://ptpb.pw/Df4X.svg
  * Wikimedia Foundation
    * Link to .svg: https://upload.wikimedia.org/wikipedia/commons/8/81/Wikimedia-logo.svg
- * Miraheze
-   * Link to .svg: https://static.miraheze.org/metawiki/3/35/Miraheze_Logo.svg
- * Sync.com
-   * Link to .svg: https://svgshare.com/i/6EX.svg
  * Backblaze
    * Link to .svg: https://svgshare.com/i/6KW.svg
  * mailbox.org
@@ -50,20 +38,13 @@ I will try my best to add the current requests
   * Source: https://commons.wikimedia.org/wiki/File:Sophos_logo.svg
  * FastMail
    * Link to .png: https://www.fastmail.com/about/logos/blue-on-transparent.png
- * Gandi.net
-   * Link to .svg: https://www.vectorlogo.zone/logos/gandi/gandi-icon.svg
  * Adobe
    * Link to .svg: https://vignette.wikia.nocookie.net/logopedia/images/0/0f/Adobe_symbol.svg/revision/latest?cb=20170206121117
  * Office365
    * Link to .svg: https://upload.wikimedia.org/wikipedia/commons/d/dd/Microsoft_Office_2013_logo.svg
  * Trello
    * Link to download page (contains logo in multiple formats including .svg): https://trello.com/about/logo
- * Wallabag
-   * Link to .svg: https://github.com/wallabag/logo/blob/master/_default/icon/svg/logo-icon-bg-black.svg
  * Sourceforge
- * Atlassian (Bitbucket Parent Company)
-   * .svg (black/white)(1.0K): https://wac-cdn.atlassian.com/assets/img/favicons/atlassian/safari-pinned-tab.svg
-   * .png (coloured)(3.6K): https://wac-cdn.atlassian.com/assets/img/favicons/atlassian/apple-touch-icon-72x72.png
  * Debian
    * Link to .svg: https://www.debian.org/logos/openlogo-nd.svg
  * ConnectWise Manage
@@ -89,14 +70,18 @@ Amazon| ✅ | v0.3.1
 AngelList | ✅ | v0.3.1
 Apple | ✅ | v0.3.1
 ArenaNet| ✅ | v0.4.0
+**Atlassian**| ✅ |
 BattleNet / Blizzard| ✅ | v0.3.1
 Binance | ✅ | v0.4.0
 Bitbucket | ✅ | v0.3.1
 Bitcoin | ✅ | v0.3.1
+**Bitpanda**| ✅ |
 Bitstamp | 🔶 | v0.3.1
+**Bitwala**| ✅ |
 Bittrex | ✅ | v0.4.0
-Bitwarden | 🔶 | v0.3.1
+Bitwarden | ✅ | v0.3.1
 Blockchain Info | ✅ | v0.4.0
+**CEXio**| ✅ |
 Cloudflare | ✅ | v0.3.1
 Coinbase | ✅ | v0.3.1
 Cozycloud| ✅ | v0.3.1
@@ -107,6 +92,7 @@ Dropbox | ✅ | v0.3.1
 Email (generic) | ✅ | v0.4.0
 Evernote | ✅ | v0.5.0
 Facebook | ✅ | v0.3.1
+**Gandi**| ✅ |
 Git (generic) | ✅ | v0.3.1
 Github | ✅ | v0.3.1
 GitLab | ✅ | v0.3.1
@@ -120,6 +106,7 @@ Iconomi | ✅ | v0.4.0
 IFTTT | ✅ | v0.3.1
 Itch | ✅ | v0.4.0
 Kickstarter | ✅ | v0.3.1
+**Kraken**| ✅ |
 Kucoin | ✅ | v0.4.0
 LastPass | ✅ | v0.3.1
 Linode | ✅ | v0.5.0
@@ -127,6 +114,7 @@ Liqui | ✅ | v0.4.0
 Mailgun | ✅ | v0.3.1
 Mastodon | ✅ | v0.3.1
 Microsoft | ✅ | v0.3.1
+**Miraheze**| ✅ |
 Mixer | ✅ | v0.4.0
 NAS (generic) | ✅ | v0.4.0
 Nextcloud | ✅ | v0.3.1
@@ -136,12 +124,14 @@ Patreon | ✅ | v0.4.0
 Paypal | ✅ | v0.3.1
 Protonmail | ✅ | v0.3.1
 Rackspace | ✅ | v0.5.0
+**Rockstar**| ✅ |
 RSS (generic) | ✅ | v0.3.1
 Seafile | 🔶 | v0.4.0
 Skrill | ✅ | v0.4.0
 Slack | ✅ | v0.3.1
 Steam | ✅ | v0.3.1
 Stripe | ✅ | v0.3.1
+**Sync**| ✅ |
 Synology | ✅ | v0.4.0
 Teamviewer | ✅ | v0.4.0
 Tumblr | ✅ | v0.4.0
@@ -150,4 +140,5 @@ Twitter | ✅ | v0.3.1
 Ubisoft | ✅ | v0.4.0
 Ubuntu | ✅ | v0.4.0
 Vultr | ✅ | v0.5.0
+**Wallabag**| ✅ |
 WordPress | ✅ | v0.3.1
