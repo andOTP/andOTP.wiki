@@ -1,8 +1,8 @@
 # Thumbnail requests
 
-Here you can request thumbnails to be included in andOTP. Just edit this page and add your request to the list (**just below this text, not the table**), please also add a **link to a suitable vector image** that we can use to save us some time. Requests without vector graphics will take a lot longer since we don't have a lot of time to spend on searching for suitable images ourselves.
+**We are going to focus on allowing custom thumbnails from now on rather than adding bespoke thumbnails** this will allow users to add any thumbnail to their entries without impacting the app or having to wait for a new release.
 
-After you added your request please bump issue [#73](https://github.com/andOTP/andOTP/issues/73) (no need to re-open it) to notify us.
+I will try my best to add the current requests
 
  * Payza
  * Kraken.com 
