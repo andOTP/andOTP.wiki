@@ -17,4 +17,5 @@ Version code | Version name | Comment
 15           | [0.5.0](https://github.com/andOTP/andOTP/releases/tag/v0.5.0) |
 16           | [0.5.0.1](https://github.com/andOTP/andOTP/releases/tag/v0.5.0.1) | Emergency security release
 17           | 0.5.1 | Google Play only, **first stable release**
-18           | [0.6.0-beta1](https://github.com/andOTP/andOTP/commit/9217028d0f26d21f9973633f42f7a7f699e8e2d6) | 
+18           | [0.6.0-beta1](https://github.com/andOTP/andOTP/releases/tag/v0.6.0-beta1) |
+19           | [0.6.0-beta2](https://github.com/andOTP/andOTP/releases/tag/v0.6.0-beta2) |
