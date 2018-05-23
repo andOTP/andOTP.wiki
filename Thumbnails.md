@@ -53,7 +53,8 @@ I will try my best to add the current requests
    * Link to .svg: https://drive.google.com/open?id=1ixZ9iOc4Sb8RY0TZl8MmhsBw18MvtvCx
  * Cloud Native
    * Link to .svg: https://drive.google.com/open?id=1469Sdx0BpYmELwQq7olD9wqrj6Hz5NJH
-
+ * Firefox
+   * Link to .svg: https://en.wikipedia.org/wiki/Firefox#/media/File:Firefox_Logo,_2017.svg
 
 # Already included
 
