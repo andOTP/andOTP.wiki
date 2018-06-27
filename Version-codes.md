@@ -19,3 +19,4 @@ Version code | Version name | Comment
 17           | 0.5.1 | Google Play only, **first stable release**
 18           | [0.6.0-beta1](https://github.com/andOTP/andOTP/releases/tag/v0.6.0-beta1) |
 19           | [0.6.0-beta2](https://github.com/andOTP/andOTP/releases/tag/v0.6.0-beta2) |
+20           | [0.6.0-beta3](https://github.com/andOTP/andOTP/releases/tag/v0.6.0-beta3) |
