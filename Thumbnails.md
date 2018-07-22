@@ -55,6 +55,8 @@ I will try my best to add the current requests
    * Link to .svg: https://drive.google.com/open?id=1469Sdx0BpYmELwQq7olD9wqrj6Hz5NJH
  * Firefox
    * Link to .svg: https://en.wikipedia.org/wiki/Firefox#/media/File:Firefox_Logo,_2017.svg
+ * Zoho Mail
+   * Link to `.png`: https://img.zohostatic.com/zmail/zm/110.2/images/mail-logo-128.png
 
 # Already included
 
