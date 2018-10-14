@@ -4,7 +4,7 @@
 
 I will try my best to add the current requests
  * Runescape 3   
-   * Link to .png http://runescape.wikia.com/wiki/File:Game_Client_icon.png?file=Game_Client_icon.png
+   * Link to .png: http://runescape.wikia.com/wiki/File:Game_Client_icon.png?file=Game_Client_icon.png
  * Payza
  * Standard Notes
    * Link to .svg: https://www.dropbox.com/s/1zyxu3o1dmncp3w/standardnotes.svg?dl=0
