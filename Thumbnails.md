@@ -3,7 +3,7 @@
 **We are going to focus on allowing custom thumbnails from now on rather than adding bespoke thumbnails** this will allow users to add any thumbnail to their entries without impacting the app or having to wait for a new release.
 
 I will try my best to add the current requests
-
+ * Runescape 3
  * Payza
  * Standard Notes
    * Link to .svg: https://www.dropbox.com/s/1zyxu3o1dmncp3w/standardnotes.svg?dl=0
