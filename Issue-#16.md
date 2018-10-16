@@ -18,3 +18,4 @@ Samsung Galaxy Note 4        | LineageOS 14.1 | LOS                 | 20171221 |
 [Samsung Galaxy S4](https://wiki.lineageos.org/devices/jfltexx) | LineageOS 14.1 | LOS | 20171213 | None   | PIN |
 Asus Zenfone 2 Z00AD (.198)  | Stock          | ????                |          | None                      | PIN / None |
 Samsung Galaxy S4 mini (LTE) | CyanogenMod 4.4.4 | AOSP             | 20150901 | None                      | 4x4
+BQ Aquaris X5 Plus           | LOS 14.1 (microG) | LOS              |          | microG (baked into the ROM) | keystore w/ device credentials; once chosen, also PIN (no keystore)
