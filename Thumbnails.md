@@ -58,6 +58,8 @@ I will try my best to add the current requests
    * Link to .svg: https://en.wikipedia.org/wiki/Firefox#/media/File:Firefox_Logo,_2017.svg
  * Zoho Mail
    * Link to `.png`: https://img.zohostatic.com/zmail/zm/110.2/images/mail-logo-128.png
+ * Namecheap
+   * Link to .svg: https://seeklogo.com/vector-logo/273737/namecheap
 
 
 # Already included
