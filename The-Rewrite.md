@@ -6,7 +6,8 @@ The most important reason for me deciding to rewrite the entire app from scratch
 
 # Current status of The Rewrite
 
-I already started working on the rewrite in a private repo and it will made public as soon as I get something even remotely functional. Below you find a checklist with the parts I am currently working on:
+I already started working on the rewrite in a private repo and it will made public as soon as I get something even remotely functional. Sadly due to personal reasons I currently don't have a lot of time to spend working on this or andOTP, so it will be a while until I get something decent. Below you find a checklist with the parts I am currently working on:
 
 * [ ] Encryption backend that allows **fingerprint login** as well as **backups using Titanium** (or similar)
-* [ ] First OTP functionality
+* [ ] First TOTP functionality with a basic UI
+* [ ] Backup and restore
