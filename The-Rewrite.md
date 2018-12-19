@@ -17,7 +17,7 @@ I already started working on the rewrite in a private repo and it will made publ
 # Plans
 
 * **Name**: Portunus ([ancient Roman god of keys, doors](https://en.wikipedia.org/wiki/Portunus_(mythology)))
-* **Technology**: Kotlin + AndroidX
+* **Technologies**: Kotlin + AndroidX
 * **Min. SDK**: 21 (Android 5.1)
 * **Encryption**: AES/GCM/NoPadding (128bit or 256bit if it still feels fluid)
 * **Key derivation**: Argon2 (+ optional KeyStore-based fingerprint unlock)
