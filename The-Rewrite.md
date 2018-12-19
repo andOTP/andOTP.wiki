@@ -13,3 +13,11 @@ I already started working on the rewrite in a private repo and it will made publ
 * [ ] Encryption backend that allows **fingerprint login** as well as **backups using Titanium** (or similar)
 * [ ] First TOTP functionality with a basic UI
 * [ ] Backup and restore
+
+# Plans
+
+* **Name**: Portunus ([ancient Roman god of keys, doors](https://en.wikipedia.org/wiki/Portunus_(mythology)))
+* **Technology**: Kotlin + AndroidX
+* **Min. SDK**: 21 (Android 5.1)
+* **Encryption**: AES/GCM/NoPadding (128bit or 256bit if it still feels fluid)
+* **Key derivation**: Argon2 (+ optional KeyStore-based fingerprint unlock)
