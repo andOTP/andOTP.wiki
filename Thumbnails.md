@@ -60,6 +60,9 @@ I will try my best to add the current requests
    * Link to `.png`: https://img.zohostatic.com/zmail/zm/110.2/images/mail-logo-128.png
  * Namecheap
    * Link to .svg: https://seeklogo.com/vector-logo/273737/namecheap
+ * Privacy.com
+   * Link to .png: https://seeklogo.com/upload/privacy-com-logo-A4FFF5E77B-seeklogo.com.png
+   * Link to .svg: https://seeklogo.com/upload/privacy-com-vector-logo-E543D9D850-seeklogo.com.zip
 
 
 # Already included
