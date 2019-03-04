@@ -6,8 +6,6 @@ I will try my best to add the current requests
  * Runescape 3 [**PNG only**]
    * Link to .png: http://runescape.wikia.com/wiki/File:Game_Client_icon.png?file=Game_Client_icon.png
  * Payza [**No SVG found**]
- * Localmonero.co
-   * Link to .svg: https://svgshare.com/i/65G.svg
  * HitBTC
    * Link to .svg: https://cryptocoincharts.info/img/exchanges/hitbtc.svg
  * Ubiquiti Networks
