@@ -3,9 +3,9 @@
 **We are going to focus on allowing custom thumbnails from now on rather than adding bespoke thumbnails** this will allow users to add any thumbnail to their entries without impacting the app or having to wait for a new release.
 
 I will try my best to add the current requests
- * Runescape 3   
+ * Runescape 3 [**PNG only**]
    * Link to .png: http://runescape.wikia.com/wiki/File:Game_Client_icon.png?file=Game_Client_icon.png
- * Payza
+ * Payza [**No SVG found**]
  * Standard Notes
    * Link to .svg: https://www.dropbox.com/s/1zyxu3o1dmncp3w/standardnotes.svg?dl=0
    * Source: https://github.com/standardnotes/forum/issues/168
