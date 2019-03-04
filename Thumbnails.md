@@ -8,8 +8,6 @@ I will try my best to add the current requests
  * Payza [**No SVG found**]
  * HitBTC
    * Link to .svg: https://cryptocoincharts.info/img/exchanges/hitbtc.svg
- * Ubiquiti Networks
-   * Link to .svg: https://ptpb.pw/Df4X.svg
  * Wikimedia Foundation
    * Link to .svg: https://upload.wikimedia.org/wikipedia/commons/8/81/Wikimedia-logo.svg
  * Backblaze
