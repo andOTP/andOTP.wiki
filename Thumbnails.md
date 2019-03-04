@@ -6,8 +6,6 @@ I will try my best to add the current requests
  * Runescape 3 [**PNG only**]
    * Link to .png: http://runescape.wikia.com/wiki/File:Game_Client_icon.png?file=Game_Client_icon.png
  * Payza [**No SVG found**]
- * Tutanota.com
-   * Link to .svg: https://rawgit.com/tutao/tutanota/master/resources/favicon/logo-favicon.svg
  * Rockstar Games
    * Link to .svg: https://upload.wikimedia.org/wikipedia/commons/5/53/Rockstar_Games_Logo.svg
  * Localmonero.co
