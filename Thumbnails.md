@@ -6,9 +6,6 @@ I will try my best to add the current requests
  * Runescape 3 [**PNG only**]
    * Link to .png: http://runescape.wikia.com/wiki/File:Game_Client_icon.png?file=Game_Client_icon.png
  * Payza [**No SVG found**]
- * Standard Notes
-   * Link to .svg: https://www.dropbox.com/s/1zyxu3o1dmncp3w/standardnotes.svg?dl=0
-   * Source: https://github.com/standardnotes/forum/issues/168
  * Localbitcoins.com
    * Raster logo: https://localbitcoins.com/cached-static/img/lbc_pin_100.ce242dbebaf8.png
    * I've requested a vector image from their support team, if they provide it I will update the link.
