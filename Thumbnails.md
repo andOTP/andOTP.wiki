@@ -10,131 +10,21 @@ I will try my best to add the current requests
    * Link to .svg: https://cryptocoincharts.info/img/exchanges/hitbtc.svg
  * Wikimedia Foundation
    * Link to .svg: https://upload.wikimedia.org/wikipedia/commons/8/81/Wikimedia-logo.svg
- * Backblaze
-   * Link to .svg: https://svgshare.com/i/6KW.svg
  * mailbox.org
    * Link to .svg: http://franz-app.s3-website.eu-central-1.amazonaws.com/recipes/dist/mailbox.org/src/icon.svg
- * INWX
-   * Link to .jpg: https://pbs.twimg.com/profile_images/888048396111446016/x3VMlntO_400x400.jpg
- * Scaleway
-   * Link to .svg: https://www.scaleway.com/assets/images/illustrations/scw-logo-large-purple.svg
-   * Link to .svg (square): https://www.scaleway.com/assets/images/illustrations/scw-logo-small-purple.svg
-   * Source: https://www.scaleway.com/about/
 * Sophos
   * Link to .svg: https://upload.wikimedia.org/wikipedia/commons/7/78/Sophos_logo.svg
   * Source: https://commons.wikimedia.org/wiki/File:Sophos_logo.svg
  * FastMail
    * Link to .png: https://www.fastmail.com/about/logos/blue-on-transparent.png
- * Adobe
-   * Link to .svg: https://vignette.wikia.nocookie.net/logopedia/images/0/0f/Adobe_symbol.svg/revision/latest?cb=20170206121117
- * Office365
-   * Link to .svg: https://upload.wikimedia.org/wikipedia/commons/d/dd/Microsoft_Office_2013_logo.svg
- * Trello
-   * Link to download page (contains logo in multiple formats including .svg): https://trello.com/about/logo
- * Sourceforge
- * Debian
-   * Link to .svg: https://www.debian.org/logos/openlogo-nd.svg
  * ConnectWise Manage
    * Link to .svg: https://drive.google.com/open?id=1D2WNsleK9SZ2PjhImO2Wvh4NluwlzsN5
  * Team Password Manager
    * Link to .svg: https://drive.google.com/open?id=1ixZ9iOc4Sb8RY0TZl8MmhsBw18MvtvCx
  * Cloud Native
    * Link to .svg: https://drive.google.com/open?id=1469Sdx0BpYmELwQq7olD9wqrj6Hz5NJH
- * Firefox
-   * Link to .svg: https://en.wikipedia.org/wiki/Firefox#/media/File:Firefox_Logo,_2017.svg
- * Zoho Mail
-   * Link to `.png`: https://img.zohostatic.com/zmail/zm/110.2/images/mail-logo-128.png
  * Namecheap
    * Link to .svg: https://seeklogo.com/vector-logo/273737/namecheap
  * Privacy.com
    * Link to .png: https://seeklogo.com/upload/privacy-com-logo-A4FFF5E77B-seeklogo.com.png
    * Link to .svg: https://seeklogo.com/upload/privacy-com-vector-logo-E543D9D850-seeklogo.com.zip
-
-
-# Already included
-
-**Status**:
- * ✅ = included as vector graphic
- * 🔶 = included as bitmap (needs to be replaced at some point)
-
-**Since**:
- * **bold** = not yet released
-
-Thumbnail | Status | Since
---------- | ------ | -----
-Amazon| ✅ | v0.3.1
-AngelList | ✅ | v0.3.1
-Apple | ✅ | v0.3.1
-ArenaNet| ✅ | v0.4.0
-**Atlassian**| ✅ |
-BattleNet / Blizzard| ✅ | v0.3.1
-Binance | ✅ | v0.4.0
-Bitbucket | ✅ | v0.3.1
-Bitcoin | ✅ | v0.3.1
-**Bitpanda**| ✅ |
-Bitstamp | 🔶 | v0.3.1
-**Bitwala**| ✅ |
-Bittrex | ✅ | v0.4.0
-Bitwarden | ✅ | v0.3.1
-Blockchain Info | ✅ | v0.4.0
-**CEXio**| ✅ |
-Cloudflare | ✅ | v0.3.1
-Coinbase | ✅ | v0.3.1
-Cozycloud| ✅ | v0.3.1
-Degiro | ✅ | v0.5.0
-Digital Ocean | ✅ | v0.3.1
-Discord | ✅ | v0.3.1
-Dropbox | ✅ | v0.3.1
-Email (generic) | ✅ | v0.4.0
-Evernote | ✅ | v0.5.0
-Facebook | ✅ | v0.3.1
-**Gandi**| ✅ |
-Git (generic) | ✅ | v0.3.1
-Github | ✅ | v0.3.1
-GitLab | ✅ | v0.3.1
-Gitea | ✅ | v0.4.0
-Google | ✅ | v0.3.1
-Godaddy | ✅ | v0.4.0
-HackerOne | ✅ | v0.3.1
-HMRC | ✅ | v0.5.0
-Hurricane Electric | ✅ | v0.4.0
-Iconomi | ✅ | v0.4.0
-IFTTT | ✅ | v0.3.1
-Itch | ✅ | v0.4.0
-Kickstarter | ✅ | v0.3.1
-**Kraken**| ✅ |
-Kucoin | ✅ | v0.4.0
-LastPass | ✅ | v0.3.1
-Linode | ✅ | v0.5.0
-Liqui | ✅ | v0.4.0
-Mailgun | ✅ | v0.3.1
-Mastodon | ✅ | v0.3.1
-Microsoft | ✅ | v0.3.1
-**Miraheze**| ✅ |
-Mixer | ✅ | v0.4.0
-NAS (generic) | ✅ | v0.4.0
-Nextcloud | ✅ | v0.3.1
-Nintendo | ✅ | v0.4.0
-Origin | ✅ | v0.3.1
-Patreon | ✅ | v0.4.0
-Paypal | ✅ | v0.3.1
-Protonmail | ✅ | v0.3.1
-Rackspace | ✅ | v0.5.0
-**Rockstar**| ✅ |
-RSS (generic) | ✅ | v0.3.1
-Seafile | 🔶 | v0.4.0
-Skrill | ✅ | v0.4.0
-Slack | ✅ | v0.3.1
-Steam | ✅ | v0.3.1
-Stripe | ✅ | v0.3.1
-**Sync**| ✅ |
-Synology | ✅ | v0.4.0
-Teamviewer | ✅ | v0.4.0
-Tumblr | ✅ | v0.4.0
-Twitch | ✅ | v0.3.1
-Twitter | ✅ | v0.3.1
-Ubisoft | ✅ | v0.4.0
-Ubuntu | ✅ | v0.4.0
-Vultr | ✅ | v0.5.0
-**Wallabag**| ✅ |
-WordPress | ✅ | v0.3.1
