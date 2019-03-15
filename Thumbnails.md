@@ -8,8 +8,6 @@ I will try my best to add the current requests
  * Payza [**No SVG found**]
  * FastMail
    * Link to .png: https://www.fastmail.com/about/logos/blue-on-transparent.png
- * ConnectWise Manage
-   * Link to .svg: https://drive.google.com/open?id=1D2WNsleK9SZ2PjhImO2Wvh4NluwlzsN5
  * Team Password Manager
    * Link to .svg: https://drive.google.com/open?id=1ixZ9iOc4Sb8RY0TZl8MmhsBw18MvtvCx
  * Cloud Native
