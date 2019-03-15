@@ -14,7 +14,7 @@ I will try my best to add the current requests
    * Link to .svg: https://drive.google.com/open?id=1ixZ9iOc4Sb8RY0TZl8MmhsBw18MvtvCx
  * Cloud Native
    * Link to .svg: https://drive.google.com/open?id=1469Sdx0BpYmELwQq7olD9wqrj6Hz5NJH
- * Namecheap
+ * Namecheap [**Gradient**]
    * Link to .svg: https://seeklogo.com/vector-logo/273737/namecheap
  * Privacy.com
    * Link to .png: https://seeklogo.com/upload/privacy-com-logo-A4FFF5E77B-seeklogo.com.png
