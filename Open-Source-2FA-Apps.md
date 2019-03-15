@@ -12,7 +12,7 @@ On this page I aim to collect open source 2FA applications for different platfor
 * **Special features**: PAM module (pam_oath) 
 
 # Windows
-### [WinAuth](https://winauth.github.io/winauth/index.html)
+### [WinAuth](https://winauth.github.io/winauth/index.html) - Archived (read-only) by owner
 * **Description**: Portable open-source Authenticator for Windows
 * **Supported formats**: TOTP, HOTP, Battle.net, Steam
 * **Special features**: full steam features supported (trading, etc)
