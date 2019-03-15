@@ -6,9 +6,7 @@ I will try my best to add the current requests
  * Runescape 3 [**PNG only**]
    * Link to .png: http://runescape.wikia.com/wiki/File:Game_Client_icon.png?file=Game_Client_icon.png
  * Payza [**No SVG found**]
- * mailbox.org
-   * Link to .svg: http://franz-app.s3-website.eu-central-1.amazonaws.com/recipes/dist/mailbox.org/src/icon.svg
-* Sophos
+ * Sophos
   * Link to .svg: https://upload.wikimedia.org/wikipedia/commons/7/78/Sophos_logo.svg
   * Source: https://commons.wikimedia.org/wiki/File:Sophos_logo.svg
  * FastMail
