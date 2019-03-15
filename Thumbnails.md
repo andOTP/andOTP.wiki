@@ -6,9 +6,6 @@ I will try my best to add the current requests
  * Runescape 3 [**PNG only**]
    * Link to .png: http://runescape.wikia.com/wiki/File:Game_Client_icon.png?file=Game_Client_icon.png
  * Payza [**No SVG found**]
- * Sophos
-  * Link to .svg: https://upload.wikimedia.org/wikipedia/commons/7/78/Sophos_logo.svg
-  * Source: https://commons.wikimedia.org/wiki/File:Sophos_logo.svg
  * FastMail
    * Link to .png: https://www.fastmail.com/about/logos/blue-on-transparent.png
  * ConnectWise Manage
