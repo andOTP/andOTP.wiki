@@ -3,7 +3,7 @@ On this page I aim to collect open source 2FA applications for different platfor
 # Cross-platform
 ### [FoxAuth](https://github.com/FoxAuth/FoxAuth)
 * **Description**: TOTP extension for **Firefox** and **Firefox Android**
-* **Supported formats**: TOTP
+* **Supported formats**: **TOTP** and **HOTP**
 * **Special features**: can import backups from other authenticators (WIP)
 
 # Linux
