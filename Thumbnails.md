@@ -17,3 +17,5 @@ I will try my best to add the current requests
  * Privacy.com
    * Link to .png: https://seeklogo.com/upload/privacy-com-logo-A4FFF5E77B-seeklogo.com.png
    * Link to .svg: https://seeklogo.com/upload/privacy-com-vector-logo-E543D9D850-seeklogo.com.zip
+ * Instagram
+   * Link to .svg: https://seeklogo.com/vector-logo/302599/instagram-new-2016
