@@ -19,4 +19,4 @@ I already started working on the rewrite in a private repo and it will made publ
 * **Technologies**: Kotlin + AndroidX
 * **Min. SDK**: 21 (Android 5.1)
 * **Encryption**: AES/GCM/NoPadding (128bit or 256bit if it still feels fluid)
-* **Key derivation**: currently PBKDF2 witb optional KeyStore-based fingerprint unlock (maybe I will switch to Argon2 at some point if I can find a decent Android implementation)
+* **Key derivation**: currently PBKDF2 with optional KeyStore-based fingerprint unlock (maybe I will switch to Argon2 at some point if I can find a decent Android implementation)
