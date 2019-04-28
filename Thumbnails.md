@@ -19,3 +19,7 @@ I will try my best to add the current requests
    * Link to .svg: https://seeklogo.com/upload/privacy-com-vector-logo-E543D9D850-seeklogo.com.zip
  * Instagram
    * Link to .svg: https://seeklogo.com/vector-logo/302599/instagram-new-2016
+ * Firefly III [**PNG only**]
+   * Link to .png: https://github.com/firefly-iii/firefly-iii/blob/master/public/android-chrome-512x512.png
+ * Mongo Lab
+   * Link to .svg: https://seeklogo.com/vector-logo/273732/mongolab
