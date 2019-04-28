@@ -22,4 +22,4 @@ I will try my best to add the current requests
  * Firefly III [**PNG only**]
    * Link to .png: https://github.com/firefly-iii/firefly-iii/blob/master/public/android-chrome-512x512.png
  * Mongo Lab
-   * Link to .svg: https://seeklogo.com/vector-logo/273732/mongolab
+   * Link to .svg: https://mlab.com/base/img/cobranded-logo-ondark.svg
