@@ -18,6 +18,7 @@ I already started working on the rewrite in a private repo and it will made publ
   - [x] **HOTP**
   - [ ] Steam
 * [ ] **Basic UI**
+* [ ] **Basic OTP functions**
 * [ ] **Backup and restore**
   - [ ] **Plain-text**
   - [ ] OpenPGP
