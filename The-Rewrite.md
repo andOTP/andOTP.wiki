@@ -10,9 +10,17 @@ After I spent a lot of time working on andOTP, collecting more and more experien
 
 I already started working on the rewrite in a private repo and it will made public as soon as I get something even remotely functional. Sadly due to personal reasons I currently don't have a lot of time to spend working on this or andOTP, so it will be a while until I get something decent. Below you find a checklist with the parts I am currently working on:
 
-* [ ] Encryption backend that allows **fingerprint login** as well as **backups using Titanium** (or similar)
-* [ ] First TOTP functionality with a basic UI
+* [ ] Encryption backend
+  - [x] Password-based encryption
+  - [ ] Fingerprint login
+* [x] OTP algorithms
+  - [x] TOTP
+  - [x] HOTP
+* [ ] Basic UI
 * [ ] Backup and restore
+  - [ ] Plain-text
+  - [ ] OpenPGP
+  - [ ] Custom encryption
 
 # Plans
 
