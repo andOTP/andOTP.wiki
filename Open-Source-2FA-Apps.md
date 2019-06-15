@@ -2,9 +2,9 @@ On this page I aim to collect open source 2FA applications for different platfor
 
 # Cross-platform
 ### [FoxAuth](https://github.com/FoxAuth/FoxAuth)
-* **Description**: TOTP extension for **Firefox** and **Firefox Android**
+* **Description**: TOTP extension for [**Firefox**](https://www.mozilla.org/firefox) and [**Firefox Android**](https://www.mozilla.org/firefox/mobile)
 * **Supported formats**: **TOTP** and **HOTP**
-* **Special features**: autofill OTP code,Dropbox sync, encryption, import backups from other authenticators (WIP)
+* **Special features**: autofill OTP code, Dropbox sync, encryption, import backups from other authenticators (WIP)
 
 # Linux
 ### [OTPClient](https://github.com/paolostivanin/OTPClient)
