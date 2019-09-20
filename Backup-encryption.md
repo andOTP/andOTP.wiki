@@ -10,7 +10,7 @@ Below you can find some details about the encryption method, key derivation and 
 # Key derivation
 
 * PBKDF2 with HMAC-SHA1
-* Random iterations (new random number each h time)
+* Random iterations (new random number each time)
 * Random 16 byte salt (newly generated each time)
 
 # Data format
