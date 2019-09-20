@@ -1,0 +1,21 @@
+This is a short summary of the backup encryption used for the password protected backups since version 0.6.3.
+Below you can find some details about the encryption method, key derivation and the dataformat of the backups.
+
+# Encryption method
+
+* AES/GCM/NoPadding
+* 12 byte IV
+* 256 bit key
+
+# Key derivation
+
+* PBKDF2 with HMAC-SHA1
+* Random iterations
+* Random 16 byte salt
+
+# Data format
+
+Binary data, simple ByteArray of all important parameters:
+
+[PBKDF2 iterations (4 bytes, Int32)] + [PBKDF2 salt (16 bytes)] + [AES IV (12 bytes)] + [Encrypted payload]
+
