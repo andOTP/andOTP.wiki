@@ -21,3 +21,6 @@ Version code | Version name | Comment
 19           | [0.6.0-beta2](https://github.com/andOTP/andOTP/releases/tag/v0.6.0-beta2) |
 20           | [0.6.0-beta3](https://github.com/andOTP/andOTP/releases/tag/v0.6.0-beta3) |
 21           | [0.6.0](https://github.com/andOTP/andOTP/releases/tag/v0.6.0) |
+22           | [0.6.1](https://github.com/andOTP/andOTP/releases/tag/v0.6.1) |
+23           | [0.6.2](https://github.com/andOTP/andOTP/releases/tag/v0.6.2) |
+24           | [0.6.3-beta1](https://github.com/andOTP/andOTP/releases/tag/v0.6.3-beta1) |
