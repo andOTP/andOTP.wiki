@@ -4,14 +4,14 @@ Below you can find some details about the encryption method, key derivation and 
 # Encryption method
 
 * AES/GCM/NoPadding
-* 12 byte IV
+* Random 12 byte IV (newly generated each time)
 * 256 bit key
 
 # Key derivation
 
 * PBKDF2 with HMAC-SHA1
-* Random iterations
-* Random 16 byte salt
+* Random iterations (new random number each h time)
+* Random 16 byte salt (newly generated each time)
 
 # Data format
 
