@@ -17,7 +17,7 @@ Below you can find some details about the encryption method, key derivation and 
 
 Binary data, simple ByteArray of all important parameters:
 
-`[PBKDF2 iterations (4 bytes, Int32)] + [PBKDF2 salt (16 bytes)] + [AES IV (12 bytes)] + [Encrypted payload]`
+`[PBKDF2 iterations (4 bytes, Int32)] + [PBKDF2 salt (12 bytes)] + [AES IV (12 bytes)] + [Encrypted payload]`
 
 **Important**: In Java ByteBuffers are Big Endian by default, so the Int32 storing the iterations is Big Endian as well!
 
