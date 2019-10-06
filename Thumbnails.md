@@ -54,3 +54,6 @@ I will try my best to add the current requests.
  * Name.com
    * SVG: https://github.com/andOTP/andOTP/issues/354
    * **Optimized:** https://github.com/EmberHeartshine/SandBox/blob/master/NameCom_96x96.svg
+ * MyHeritage.com
+   * SVG: https://image.flaticon.com/icons/svg/49/49057.svg
+   * PNG: https://upload.wikimedia.org/wikipedia/commons/7/7c/Large_MyHeritage_logo.png
