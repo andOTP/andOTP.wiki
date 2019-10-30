@@ -1,6 +1,6 @@
 # Welcome to the andOTP wiki!
 
-If you have any questions please **check out the [FAQ](https://github.com/andOTP/andOTP/wiki/Frequently-Asked-Questions)** first. If you don't find the answer you were looking for there, feel free to [send me an email](mailto:andotp@shadowice.org) or [open an issue](https://github.com/andOTP/andOTP/issues/new).
+If you have any questions please **check out the [FAQ](https://github.com/andOTP/andOTP/wiki/Frequently-Asked-Questions)** first. If you don't find the answer you were looking for there, feel free to [open an issue](https://github.com/andOTP/andOTP/issues/new) here on Github.
 
 Here you can
  * check out other [great open source 2FA Apps](https://github.com/andOTP/andOTP/wiki/Open-Source-2FA-Apps) (also for different platforms)
