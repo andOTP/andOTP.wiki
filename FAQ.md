@@ -1,4 +1,5 @@
-* [(1) Why is "Automatically backup on new entries" grayed out?](#user-content-faq1)
+## Frequently Asked Questions
+* [(1) Why is "Automatically backup on new entries" grayed out in the settings?](#user-content-faq1)
 
 <a name="faq1"></a>
 **(1) Why is "Automatically backup on new entries" grayed out?**
