@@ -12,7 +12,7 @@ There is currently only one option to unlock andOTP with a fingerprint. For that
  * **Database encryption** has to be set to **Android KeyStore**
  * **Authentication** has to be set to **Device credentials**
 
-In the future it is also planed to add an optional fingerprint login to the **Password / PIN** encryption, but this will require a major rework of the code so it will have to wait a while until I find the time.
+In the future it is planed to add an optional fingerprint login to the **Password / PIN** encryption, but this will require a major rework of the code so it will have to wait a while until I find the time to properly implement it.
 
 <a name="faq2"></a>
 **(2) Why is "Automatically backup on new entries" grayed out?**
