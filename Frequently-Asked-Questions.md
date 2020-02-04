@@ -36,3 +36,17 @@ Tokens using the [TOTP algorithm](https://en.wikipedia.org/wiki/Time-based_One-t
 Which timezone you are on should not matter for the generation of the tokens since the time is converted to [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) before the calculation. But you have to make sure that the current local time and the timezone set in your phone match each other, otherwise a wrong UTC value is calculated. In most cases the automatic settings in Android should take care of this.
 
 Related issues: [[Information] UTC -3 Sao Paulo without Summer Time (#404)](https://github.com/andOTP/andOTP/issues/404)
+
+<a name="faq4"></a>
+**(4) I reinstalled the app, but it still has my old data!**
+
+This is most likely because your phone is configured to use Google Backup, which restores your old settings when you reinstall the app.
+If you want to get rid of your old data you can do the following:
+
+1. Go to your phones settings
+2. Go to **Apps -> andOTP -> Storage & cache**
+3. Select **Clear storage** and confirm
+
+After that the apps old data should have been wiped and you can set it up from scratch again.
+
+The exact options for step 2 might be named slightly different between different Android versions and device vendors and you might have to click something like **Show all apps** before you see **andOTP** listed.
