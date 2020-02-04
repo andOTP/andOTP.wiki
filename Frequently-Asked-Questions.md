@@ -2,7 +2,7 @@
 * [(1) How can I unlock the app with my fingerprint?](#user-content-faq1)
 * [(2) Why is "Automatically backup on new entries" grayed out in the settings?](#user-content-faq2)
 * [(3) The generated tokens are not working!](#user-content-faq3)
-* [(4) I reinstalled the app, but it still has my old data!](#user-content-faq4)
+* [(4) I reinstalled the app, but it still has my old data and password!](#user-content-faq4)
 
 ## FAQ
 
@@ -39,7 +39,7 @@ Which timezone you are on should not matter for the generation of the tokens sin
 Related issues: [[Information] UTC -3 Sao Paulo without Summer Time (#404)](https://github.com/andOTP/andOTP/issues/404)
 
 <a name="faq4"></a>
-**(4) I reinstalled the app, but it still has my old data!**
+**(4) I reinstalled the app, but it still has my old data and password!**
 
 This is most likely because your phone is configured to use Google Backup, which restores your old settings when you reinstall the app.
 If you want to get rid of your old data you can do the following:
