@@ -2,6 +2,7 @@
 * [(1) How can I unlock the app with my fingerprint?](#user-content-faq1)
 * [(2) Why is "Automatically backup on new entries" grayed out in the settings?](#user-content-faq2)
 * [(3) The generated tokens are not working!](#user-content-faq3)
+* [(4) I reinstalled the app, but it still has my old data!](#user-content-faq4)
 
 ## FAQ
 
