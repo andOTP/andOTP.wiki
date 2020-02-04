@@ -31,4 +31,7 @@ To be able to use this function several conditions have to be met:
 **(3) The generated tokens are not working!**
 
 Tokens using the [TOTP algorithm](https://en.wikipedia.org/wiki/Time-based_One-time_Password_algorithm) (the ones that get re-generated every 30 s) are calculated based on the current time, which has to match between the phone and the server you are trying to authenticate to. Since they are usually only valid for 30 s, even small deviations of just 1 min can cause them to fail. In most cases the easiest way to ensure your phone is using the correct time is to use the automatic time settings of Android.
+
 Which timezone you are on should not matter for the generation of the tokens since the time is converted to [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) before the calculation. But you have to make sure that the current local time and the timezone set in your phone match each other, otherwise a wrong UTC value is calculated. In most cases the automatic settings in Android should take care of this.
+
+Related issues: [[Information] UTC -3 Sao Paulo without Summer Time (#404)](https://github.com/andOTP/andOTP/issues/404)
