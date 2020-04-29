@@ -6,7 +6,8 @@ The andOTP backup files are JSON files which contain just one JSON array of all 
     "issuer":"<String>",
     "label":"<String>",
     "digits":<Int (default: 6)>,
-    "period":<Int (default: 30)>,
+    "period":<Int (only for TOTP and STEAM, default: 30)>,
+    "counter":<Int (only for HOTP)>,
     "type":"<TOTP, HOTP or STEAM>",
     "algorithm":"<SHA1, SHA256 or SHA512>",
 
