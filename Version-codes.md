@@ -27,3 +27,5 @@ Version code | Version name | Comment
 25           | [0.6.3](https://github.com/andOTP/andOTP/releases/tag/v0.6.3) |
 26           | [0.6.3.1](https://github.com/andOTP/andOTP/releases/tag/v0.6.3.1) |
 27           | [0.7.0-beta1](https://github.com/andOTP/andOTP/releases/tag/v0.7.0-beta1) |
+28           | [0.7.0](https://github.com/andOTP/andOTP/releases/tag/v0.7.0) |
+29           | [0.7.1-beta1](https://github.com/andOTP/andOTP/releases/tag/v0.7.1-beta1) |
