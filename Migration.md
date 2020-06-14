@@ -2,6 +2,15 @@ To migrate your accounts from other 2FA apps you have different options, here I 
 
 # General purpose
 
+## [googleOTP-to-andOTP](https://github.com/wmdebrito/googleOTP-to-andOTP)
+* **Language**: Python | protoc | protobuf
+* **Created by**: [wmdebrito](https://github.com/wmdebrito)
+* **Requires**: Scan QRCode, convert, and download to phone
+* **Generates**:
+  - JSON file to be imported by andOTP as backup 
+* **Supports**:
+  - Google Authenticator
+
 ## [android-otp-extractor](https://github.com/puddly/android-otp-extractor)
 * **Language**: Python
 * **Created by**: [puddly](https://github.com/puddly)
