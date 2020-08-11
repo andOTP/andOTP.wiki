@@ -70,6 +70,11 @@ _NOTE: Paypal supports alternative MFA as of March 2019.[[source]](https://benbr
 * **Description**:
   1. Follow the method for your device in the _SteamTimeIdler_ wiki available [here](https://github.com/SteamTimeIdler/stidler/wiki/Getting-your-%27shared_secret%27-code-for-use-with-Auto-Restarter-on-Mobile-Authentication).
   2. Where it says to get the `"shared_secret"` field, instead get the secret from the `"uri"` field.
-    The `"uri"` field follows the more common `otpauth` format which looks like this: `"uri":"otpauth:\/\/totp\/Steam:USERNAME?secret=################################&issuer=Steam"`.
-    You need to grab everything from the end of `?secret=` up to `&issuer=Steam"`.
+     The `"uri"` field follows the more common `otpauth` format which looks like this:
+
+     ```
+     "uri":"otpauth:\/\/totp\/Steam:USERNAME?secret=################################&issuer=Steam"
+     ```
+
+     You need to grab everything from the end of `?secret=` up to `&issuer=Steam"`.
   3. The resulting string can be input into andOTP as your accounts _Secret_. **Don't forget to check if andOTP displays the same token as the app you used to extract the shared secret!**
