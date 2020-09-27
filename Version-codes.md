@@ -33,3 +33,4 @@ Version code | Version name | Comment
 31           | [0.7.1](https://github.com/andOTP/andOTP/releases/tag/v0.7.1) |
 32           | [0.7.1.1](https://github.com/andOTP/andOTP/releases/tag/v0.7.1.1) | Last release supporting Android versions below 5.1
 33           | [0.8.0-beta1](https://github.com/andOTP/andOTP/releases/tag/v0.8.0-beta1) |
+34           | [0.8.0-beta2](https://github.com/andOTP/andOTP/releases/tag/v0.8.0-beta2) |
