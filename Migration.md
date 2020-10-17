@@ -48,3 +48,11 @@ To migrate your accounts from other 2FA apps you have different options, here I 
 # [OneTimePad (discontinued project)](https://github.com/kckrinke/onetimepad)
 * In the latest version of OneTimePad you can manually list the account label and the shared secret (one-by-one) when you long-press each of the accounts and then on the "eyes" icon on top. Also the QR code is shown which you can scan by andOTP. This was introduced in commit https://github.com/kckrinke/onetimepad/commit/55aef4e6fc20586e9ec5783e645ba0d843e524ea .
 * **Generates**: QR codes (and shared-secret text so that you can write it down) to be scanned by andOTP
+
+# Authenticator Plus
+
+## [Authenticator Plus to andOTP Magiculator](https://github.com/adiov/authplus-to-andotp-magiculator)
+* **Language**: Python
+* **Created by**: [adiov](https://github.com/adiov) (see [#674](https://github.com/flocke/andOTP/issues/674))
+* **Requires**: Authenticator Plus backup database (usually authplus.db)
+* **Generates**: Plaintext JSON file to be imported as backup in andOTP
