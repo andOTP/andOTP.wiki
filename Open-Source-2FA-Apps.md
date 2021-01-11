@@ -5,6 +5,10 @@ On this page I aim to collect open source 2FA applications for different platfor
 * **Description**: TOTP extension for [**Firefox**](https://www.mozilla.org/firefox) and [**Firefox Android**](https://www.mozilla.org/firefox/mobile)
 * **Supported formats**: **TOTP** and **HOTP**
 * **Special features**: autofill OTP code, Dropbox sync, encryption, import backups from other authenticators (WIP)
+### [KeePassXC](https://keepassxc.org/)
+* **Description**: Cross platform (Linux, Mac, Windows), open source, off-line password manager endorsed by [Electronic Frontier Foundation](https://ssd.eff.org/en/module/how-use-keepassxc)
+* **Supported formats**: **TOTP**
+* **Special features**: KDBX format database compatibility; Chrome, Firefox, Edge + more web browser integration; CLI and QT5 GUI
 
 # Linux
 ### [OTPClient](https://github.com/paolostivanin/OTPClient)
