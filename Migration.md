@@ -11,6 +11,17 @@ To migrate your accounts from other 2FA apps you have different options, here I 
 * **Supports**:
   - Google Authenticator
 
+## [otpauth](https://github.com/dim13/otpauth)
+* **Language**: Go | protobuf
+* **Created by**: [dim13](https://github.com/dim13)
+* **Requires**: Scan QR-Code
+* **Generates**:
+  - Plain `otpauth://` links
+  - `otpauth://` QR-Codes
+  - Evaluates codes | serves HTTP page with QR and codes
+* **Supports**:
+  - Google Authenticator
+
 ## [android-otp-extractor](https://github.com/puddly/android-otp-extractor)
 * **Language**: Python
 * **Created by**: [puddly](https://github.com/puddly)
