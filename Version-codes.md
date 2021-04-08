@@ -35,4 +35,4 @@ Version code | Version name | Comment
 33           | [0.8.0-beta1](https://github.com/andOTP/andOTP/releases/tag/v0.8.0-beta1) |
 34           | [0.8.0-beta2](https://github.com/andOTP/andOTP/releases/tag/v0.8.0-beta2) |
 35           | [0.8.0](https://github.com/andOTP/andOTP/releases/tag/v0.8.0) |
-35           | [0.9.0](https://github.com/andOTP/andOTP/releases/tag/v0.9.0-beta1) |
+36           | [0.9.0](https://github.com/andOTP/andOTP/releases/tag/v0.9.0-beta1) |
