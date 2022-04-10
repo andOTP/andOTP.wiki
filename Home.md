@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 # Welcome to the andOTP wiki!
 
 If you have any questions please **check out the [FAQ](https://github.com/andOTP/andOTP/wiki/Frequently-Asked-Questions)** first. If you don't find the answer you were looking for there, feel free to [open an issue](https://github.com/andOTP/andOTP/issues/new) here on Github.
